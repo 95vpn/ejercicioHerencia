@@ -15,14 +15,19 @@ namespace ejercicioHerencia
 
         }
 
-        public void ArrancarMotor()
+        public void ArrancarMotor(string sonidoAlArrancar)
         {
-
+            Console.WriteLine($"Arranca el motor: {sonidoAlArrancar}");
         }
 
-        public void PararMotor()
+        public void PararMotor(string sonidoAlParar)
         {
+            Console.WriteLine($"Parando el motor: {sonidoAlParar}");
+        }
 
+        public virtual void Conducir()
+        {
+            Console.WriteLine("Este es el codigo generico para el metodo conducir");
         }
     }
 }

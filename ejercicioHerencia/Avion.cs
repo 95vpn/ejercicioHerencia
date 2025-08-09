@@ -13,14 +13,19 @@ namespace ejercicioHerencia
 
         }
 
-        public void ArrancarMotor()
+        public void Aterrizar()
         {
-
+            Console.WriteLine("Aterrizando");
         }
 
-        public void PararMotor()
+        public void Despegar()
         {
+            Console.WriteLine("Despegando");
+        }
 
+        public override void Conducir()
+        {
+            Console.WriteLine("Surcando los cielos");
         }
     }
 }
